@@ -1,31 +1,5 @@
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: speedtest-cli
-  binnames:
-    - speedtest-cli
-  visiblename: speedtest-cli
-  version: 2.1.3
-  origversion: 2.1.3-2
-  status: newest
-  maintainers:
-    - jcc@debian.org
-  categories:
-    - utils
-- repo: mx_21
-  subrepo: main
-  srcname: speedtest-cli
-  binnames:
-    - speedtest-cli
-  visiblename: speedtest-cli
-  version: 2.1.3
-  origversion: 2.1.3-1~mx21+1
-  status: newest
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: speedtest-cli
   binnames:
     - speedtest-cli
@@ -36,20 +10,20 @@
   maintainers:
     - jcc@debian.org
   categories:
-    - utils
-- repo: ubuntu_20_04
-  subrepo: focal/universe
+    - misc
+- repo: parrot
+  subrepo: parrot/main
   srcname: speedtest-cli
   binnames:
     - speedtest-cli
   visiblename: speedtest-cli
-  version: 2.1.2
-  origversion: 2.1.2-2
-  status: outdated
+  version: 2.1.3
+  origversion: 2.1.3-3
+  status: newest
   maintainers:
     - jcc@debian.org
   categories:
-    - universe/misc
+    - misc
 - repo: alpine_3_18
   subrepo: main
   srcname: speedtest-cli
@@ -61,17 +35,6 @@
   summary: Command line interface for testing internet bandwidth using speedtest.net
   maintainers:
     - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: speedtest-cli
-  binname: speedtest-cli
-  visiblename: speedtest-cli
-  version: 2.1.3
-  origversion: 2.1.3-11
-  status: newest
-  summary: Command line interface for testing internet bandwidth using speedtest.net
   licenses:
     - Apache-2.0
 - repo: alpine_3_18
@@ -466,20 +429,6 @@
     - Unspecified
 - repo: fedora_40
   subrepo: release
-  srcname: python-speedtest-cli
-  binnames:
-    - python3-speedtest-cli
-  visiblename: python-speedtest-cli
-  version: 2.1.3
-  origversion: 2.1.3-11.fc40
-  status: newest
-  summary: Command-line interface for testing internet bandwidth using speedtest.net
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
   srcname: speedtest-cli
   binnames:
     - speedtest-cli
@@ -492,16 +441,16 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_40
   subrepo: release
-  srcname: speedtest-cli
+  srcname: python-speedtest-cli
   binnames:
-    - speedtest-cli
-  visiblename: speedtest-cli
+    - python3-speedtest-cli
+  visiblename: python-speedtest-cli
   version: 2.1.3
-  origversion: 2.1.3-12.fc41
+  origversion: 2.1.3-11.fc40
   status: newest
-  summary: Command line interface for testing internet bandwidth
+  summary: Command-line interface for testing internet bandwidth using speedtest.net
   licenses:
     - ASL 2.0
   categories:
@@ -516,6 +465,20 @@
   origversion: 2.1.3-13.fc41
   status: newest
   summary: Command-line interface for testing internet bandwidth using speedtest.net
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: speedtest-cli
+  binnames:
+    - speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.3
+  origversion: 2.1.3-12.fc41
+  status: newest
+  summary: Command line interface for testing internet bandwidth
   licenses:
     - ASL 2.0
   categories:
@@ -562,20 +525,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: nix_stable_24_05
-  srcname: python312Packages.speedtest-cli
-  visiblename: python3.12-speedtest-cli
-  version: 2.1.3
-  origversion: null
-  status: newest
-  summary: Command line interface for testing internet bandwidth using speedtest.net
-  maintainers:
-    - makefu@syntax-fehler.de
-    - domen@dev.si
-  licenses:
-    - Apache-2.0
-  categories:
-    - python312Packages
 - repo: fedora_43
   subrepo: release
   srcname: python-speedtest-cli
@@ -783,6 +732,19 @@
     - Apache-2
   categories:
     - net
+- repo: nix_stable_25_11
+  srcname: python312Packages.speedtest-cli
+  visiblename: python3.12-speedtest-cli
+  version: 2.1.3
+  origversion: null
+  status: newest
+  summary: Command line interface for testing internet bandwidth using speedtest.net
+  maintainers:
+    - makefu@syntax-fehler.de
+  licenses:
+    - Apache-2.0
+  categories:
+    - python312Packages
 - repo: mageia_10
   subrepo: core/release
   srcname: python-speedtest-cli
@@ -822,6 +784,17 @@
   summary: Command line interface for testing internet bandwidth using speedtest.net
   licenses:
     - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: speedtest-cli
+  binname: speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.3
+  origversion: 2.1.3-11
+  status: newest
+  summary: Command line interface for testing internet bandwidth using speedtest.net
+  licenses:
+    - Apache-2.0
 - repo: manjaro_unstable
   subrepo: extra
   srcname: speedtest-cli
@@ -833,6 +806,19 @@
   summary: Command line interface for testing internet bandwidth using speedtest.net
   licenses:
     - Apache-2.0
+- repo: mx_21
+  subrepo: main
+  srcname: speedtest-cli
+  binnames:
+    - speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.3
+  origversion: 2.1.3-1~mx21+1
+  status: newest
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - utils
 - repo: nix_stable_24_05
   srcname: python311Packages.speedtest-cli
   visiblename: python3.11-speedtest-cli
@@ -848,6 +834,20 @@
   categories:
     - python311Packages
 - repo: nix_stable_24_05
+  srcname: python312Packages.speedtest-cli
+  visiblename: python3.12-speedtest-cli
+  version: 2.1.3
+  origversion: null
+  status: newest
+  summary: Command line interface for testing internet bandwidth using speedtest.net
+  maintainers:
+    - makefu@syntax-fehler.de
+    - domen@dev.si
+  licenses:
+    - Apache-2.0
+  categories:
+    - python312Packages
+- repo: nix_stable_24_05
   srcname: speedtest-cli
   visiblename: speedtest-cli
   version: 2.1.3
@@ -912,8 +912,8 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_25_05
-  srcname: python313Packages.speedtest-cli
-  visiblename: python3.13-speedtest-cli
+  srcname: python312Packages.speedtest-cli
+  visiblename: python3.12-speedtest-cli
   version: 2.1.3
   origversion: null
   status: newest
@@ -924,10 +924,10 @@
   licenses:
     - Apache-2.0
   categories:
-    - python313Packages
+    - python312Packages
 - repo: nix_stable_25_05
-  srcname: python312Packages.speedtest-cli
-  visiblename: python3.12-speedtest-cli
+  srcname: python313Packages.speedtest-cli
+  visiblename: python3.13-speedtest-cli
   version: 2.1.3
   origversion: null
   status: newest
@@ -938,7 +938,7 @@
   licenses:
     - Apache-2.0
   categories:
-    - python312Packages
+    - python313Packages
 - repo: nix_stable_25_11
   srcname: python313Packages.speedtest-cli
   visiblename: python3.13-speedtest-cli
@@ -953,30 +953,6 @@
   categories:
     - python313Packages
 - repo: nix_stable_25_11
-  srcname: speedtest-cli
-  visiblename: speedtest-cli
-  version: 2.1.3
-  origversion: null
-  status: newest
-  summary: Command line interface for testing internet bandwidth using speedtest.net
-  maintainers:
-    - makefu@syntax-fehler.de
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: python312Packages.speedtest-cli
-  visiblename: python3.12-speedtest-cli
-  version: 2.1.3
-  origversion: null
-  status: newest
-  summary: Command line interface for testing internet bandwidth using speedtest.net
-  maintainers:
-    - makefu@syntax-fehler.de
-  licenses:
-    - Apache-2.0
-  categories:
-    - python312Packages
-- repo: nix_stable_26_05
   srcname: speedtest-cli
   visiblename: speedtest-cli
   version: 2.1.3
@@ -989,7 +965,7 @@
     - Apache-2.0
 - repo: nix_stable_26_05
   srcname: python314Packages.speedtest-cli
-  visiblename: python3.14-speedtest-cli
+  visiblename: speedtest-cli
   version: 2.1.3
   origversion: null
   status: newest
@@ -1001,8 +977,19 @@
   categories:
     - python314Packages
 - repo: nix_stable_26_05
+  srcname: speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.3
+  origversion: null
+  status: newest
+  summary: Command line interface for testing internet bandwidth using speedtest.net
+  maintainers:
+    - makefu@syntax-fehler.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_05
   srcname: python313Packages.speedtest-cli
-  visiblename: python3.13-speedtest-cli
+  visiblename: speedtest-cli
   version: 2.1.3
   origversion: null
   status: newest
@@ -1015,7 +1002,7 @@
     - python313Packages
 - repo: nix_stable_26_11
   srcname: python314Packages.speedtest-cli
-  visiblename: python3.14-speedtest-cli
+  visiblename: speedtest-cli
   version: 2.1.3
   origversion: null
   status: newest
@@ -1027,19 +1014,6 @@
   categories:
     - python314Packages
 - repo: nix_stable_26_11
-  srcname: python313Packages.speedtest-cli
-  visiblename: python3.13-speedtest-cli
-  version: 2.1.3
-  origversion: null
-  status: newest
-  summary: Command line interface for testing internet bandwidth using speedtest.net
-  maintainers:
-    - makefu@syntax-fehler.de
-  licenses:
-    - Apache-2.0
-  categories:
-    - python313Packages
-- repo: nix_stable_26_11
   srcname: speedtest-cli
   visiblename: speedtest-cli
   version: 2.1.3
@@ -1050,6 +1024,19 @@
     - makefu@syntax-fehler.de
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: python313Packages.speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.3
+  origversion: null
+  status: newest
+  summary: Command line interface for testing internet bandwidth using speedtest.net
+  maintainers:
+    - makefu@syntax-fehler.de
+  licenses:
+    - Apache-2.0
+  categories:
+    - python313Packages
 - repo: nix_unstable
   srcname: python313Packages.speedtest-cli
   visiblename: speedtest-cli
@@ -1223,32 +1210,6 @@
     - jcc@debian.org
   categories:
     - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: speedtest-cli
-  binnames:
-    - speedtest-cli
-  visiblename: speedtest-cli
-  version: 2.1.3
-  origversion: 2.1.3-3
-  status: newest
-  maintainers:
-    - jcc@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: speedtest-cli
-  binnames:
-    - speedtest-cli
-  visiblename: speedtest-cli
-  version: 2.1.3
-  origversion: 2.1.3-3
-  status: newest
-  maintainers:
-    - jcc@debian.org
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: net/speedtest-cli
   binname: speedtest-cli
@@ -1291,6 +1252,32 @@
   version: 2.1.3
   origversion: 2.1.3-5
   status: newest
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: speedtest-cli
+  binnames:
+    - speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.3
+  origversion: 2.1.3-2
+  status: newest
+  maintainers:
+    - jcc@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: speedtest-cli
+  binnames:
+    - speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.3
+  origversion: 2.1.3-3
+  status: newest
+  maintainers:
+    - jcc@debian.org
+  categories:
+    - utils
 - repo: pypi
   srcname: speedtest-cli
   binname: speedtest-cli
@@ -1435,19 +1422,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: speedtest-cli
-  binnames:
-    - speedtest-cli
-  visiblename: speedtest-cli
-  version: 2.0.0
-  origversion: 2.0.0-1
-  status: outdated
-  maintainers:
-    - jcc@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_18_04
   subrepo: bionic-updates/universe
   srcname: speedtest-cli
   binnames:
@@ -1458,6 +1432,19 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: speedtest-cli
+  binnames:
+    - speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: outdated
+  maintainers:
+    - jcc@debian.org
   categories:
     - universe/misc
 - repo: ubuntu_20_04
@@ -1471,6 +1458,19 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: speedtest-cli
+  binnames:
+    - speedtest-cli
+  visiblename: speedtest-cli
+  version: 2.1.2
+  origversion: 2.1.2-2
+  status: outdated
+  maintainers:
+    - jcc@debian.org
   categories:
     - universe/misc
 - repo: ubuntu_22_04
